@@ -10,6 +10,12 @@ This software tool enables connections to various industrial devices using the *
 
 ---
 
+## Video tutorials
+
+Short getting-started videos: [NexusIndusLog on YouTube](https://www.youtube.com/@NexusIndusLog)
+
+---
+
 ## Protocols
 
 ### 1. Modbus/TCP
@@ -74,4 +80,4 @@ Depending on the cycle time you target, you must pair the preparation blocks wit
 | **1 ms cycle** | `Probe_data_1ms` | `Values_to_probe_4` <br> `Values_to_probe_5` |
 | **5 ms cycle** | `Probe_data_5ms` | `Values_to_probe_1` <br> `Values_to_probe_2` <br> `Values_to_probe_3` |
 
-> 🔗 **Demonstration Tutorials:** [Link to be defined]
+> 🔗 **Demonstration Tutorials:** [NexusIndusLog on YouTube](https://www.youtube.com/@NexusIndusLog)
